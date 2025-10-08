@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .navbar {
+            background-color: rgb(248, 166, 3) !important;
+            color: rgb(5, 5, 151);
+        }
+
+        .dropdown-item {
+            padding: 10px 20px;
+        }
+
+        .central-library-banner {
+            /*background: url('banner2.jpg') no-repeat center center/cover; /* Add your image URL */
+            background-color: bisque;
+            color: white;
+            padding: 10px 0;
+            position: relative;
+            text-align: center;
+        }
+
+        .central-library-banner h1 {
+            font-size: 3rem;
+            /*background-color: aqua;*/
+            font-family: 'Georgia', serif;
+            color: #19257d;
+            position: relative;
+            /*bottom: 25px;
+            left: 20px;*/
+            text-align: center;
+        }
+
+        .central-library-banner p {
+            font-size: 1rem;
+
+            position: relative;
+            /*bottom: 1px;
+            left: 25px;*/
+            text-align: center;
+        }
+
+        .resources-section a {
+            color: #f8a603;
+            text-decoration: none;
+        }
+
+        .resources-section a:hover {
+            text-decoration: underline;
+        }
+
+        .table {
+            width: 100%;
+            margin-top: 3px;
+            border: 10px solid #ddd;
+        }
+
+        .table th,
+        .table td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        .table th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        footer {
+            background-color: #696b6d;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        footer .social-media {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 10px;
+        }
+
+        footer .social-media a {
+            color: #130454;
+            font-size: 1.5rem;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        footer .social-media a span {
+            margin-left: 8px;
+            font-size: 1rem;
+        }
+
+        footer .social-media a:hover {
+            transform: scale(1.1);
+        }
+
+        footer .contact-info {
+            margin-top: 10px;
+            text-align: center;
+        }
+
+        footer .contact-info ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        footer .contact-info ul li {
+            font-size: 1rem;
+            margin: 5px 0;
+            color: #f1f6f5;
+        }
+
+        footer .footer-bottom {
+            margin-top: 10px;
+        }
+
+        footer .footer-bottom p {
+            font-size: 1rem;
+            color: #f1f6f5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <!-- Header section 1-->
+        <div class="row" style="background-color: rgb(248, 166, 3);">
+            <div class="col-md-1"></div>
+
+            <div class="col-md-10 d-flex justify-content-between">
+                <!-- Social Icons on the left -->
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/ZealInstitutes/" class="btn btn-social-icon btn-facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/p/C6GCpjfNLXO/?utm_source=ig_web_copy_link"
+                        class="btn btn-social-icon btn-instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="btn btn-social-icon btn-linkedin">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                    <a href="https://x.com/ZealEduSoc" class="btn btn-social-icon btn-telegram">
+                        <i class="bi bi-telegram"></i>
+                    </a>
+                </div>
+
+                <!-- Dropdown Button on the right -->
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton"
+                        data-bs-toggle="dropdown" aria-expanded="false"
+                        style="background-color:#f8a603 ;border-color:#f8a603 ; color:rgb(5,5,151)">
+                        ERP LOGIN
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <li><a class="dropdown-item" href="stu_login.html">Student ERP</a></li>
+                        <li><a class="dropdown-item" href="admin_login.html">Admin ERP</a></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="col-md-1"></div>
+        </div>
+
+
+        <!-- Header Section -->
+        <div class="row" style="color:rgb(5, 5, 151)">
+            <div class="col-md-3 text-center">
+                <a target="_blank" href="https://www.youtube.com/watch?v=MsyFh-CAIKI"><img src="1.jpg" alt="logo1"
+                        height="100%" width="120px"></a>
+            </div>
+
+            <div class="col-md-6" style="text-align:center; ">
+                <h4>Zeal Education Society</h4>
+                <h2>ZEAL COLLEGE OF ENGINEERING & RESEARCH, PUNE</h2>
+                <p><i>An Autonomous Institute affiliated to Savitribai Phule Pune University <br /> ISO:21001:2018
+                        (EoMS) Certified Institute | Accredited with 'A+' Grade by NAAC</i></p>
+            </div>
+
+            <div class="col-md-3 text-center">
+                <a target="_blank" href="https://www.youtube.com/watch?v=MsyFh-CAIKI"><img src="2.jpg" alt="logo2"
+                        height="100%" width="120px"></a>
+            </div>
+
+        </div>
+
+
+        <!-- Navbar Section -->
+        <div class="row">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="testing1.html">HOME</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                        <ul class="navbar-nav">
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="https://zcoer.in/about-us/" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    ABOUT US
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="https://zcoer.in/why-zeal/">Why Zeal ?</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/vision-and-mission/">Vision and
+                                            Mission</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/founder-directors-message/">Founder Director's
+                                            Message</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/secretarys-message/">Secretary's
+                                            Message</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/from-the-principals-desk/">From
+                                            the Principal's Desk </a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/awards-and-recognitions/">Awards
+                                            and Recognitions</a></li>
+                                </ul>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="https://zcoer.in/governance/" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    GOVERNANCE
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="https://zcoer.in/governance/">Governing Body</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/zcoer-organogram/">ZCOER
+                                            Organogram</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/aicte-approvals/">AICTE
+                                            Approvals</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/aicte-sppu-approvals/">SPPU
+                                            Approvals</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/audited-statements/">Audited
+                                            Statements</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/policies/">Policies</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/committees/">Committees /
+                                            Cells</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="https://zcoer.in/admission-procedure/"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    ADMISSION
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="https://zcoer.in/program-intake/">Courses
+                                            Offered</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/eligibility-criteria/">Eligiblity Criteria</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/admission-procedure/">Admission
+                                            Procedure</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/documents-required-for-admission/">Documents Required
+                                            For Admission</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/fees-structure/">Fees
+                                            Structure</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/wp-content/uploads/2025/02/Information-Brochure_ZCOERPUNE.pdf">College
+                                            Information Brochure</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/scholarship-information/">Scholarship Information</a>
+                                    </li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/against-cap-institute-level-schedule/">Against CAP &
+                                            IL Admission Schedule</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/admission-enquiry/">Admission
+                                            Enquiry</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/college-bus-route-information/">College Bus Route
+                                            Information</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="https://zcoer.in/academic-council/"
+                                    role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    ACADEMICS
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="https://zcoer.in/academic-council/">Autonomy</a>
+                                    </li>
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/academic-calendar-university/">University Pattern</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page"
+                                    href="https://zcoer.in/f-y-b-tech/">DEPARTMENTS</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://zcoer.in/research-zcoer/">RESEARCH</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://zcoer.in/message-from-controller-of-examination/">EXAM
+                                    CELL</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://zcoer.in/dean-tp-message/">PLACEMENTS</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="https://zcoer.in/constitution/" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    ACCREDITATION
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="https://zcoer.in/constitution/">IQAC</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/cycle/">NAAC</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/cycle/#">NBA</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/iso/">ISO</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="https://zcoer.in/our-campus/" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    FACILITIES
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item"
+                                            href="https://zcoer.in/message-from-library-head/">Central Library</a></li>
+                                    <li><a class="dropdown-item" href="https://zcoer.in/our-campus/">Central
+                                            Facilities</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="https://zcoer.in/contact-us/">CONTACT US</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+
+
+        <!-- Central Library Banner Section -->
+        <div class="row central-library-banner" style="color: black">
+            <div class="col-md-12 text-left">
+                <h1 class="display-2">CENTRAL LIBRARY</h1>
+                <p class="small"><a href="#">Home</a> > <a href="#">Campus Life</a> > <a href="#">Central Library</a>
+                </p>
+            </div>
+        </div>
+        <br />
+
+        <!-- Main Content Section -->
+        <div class="row">
+            <div class="col-md-6">
+                <div class="library-info">
+                    <h3>About the Library</h3>
+                    <p>The Central Library at Zeal College of Engineering & Research, Pune, is a hub of knowledge and
+                        resources. With over 20,000 books, journals, and e-resources, it supports the academic and
+                        research needs of students and faculty alike. The library provides both traditional and modern
+                        facilities, including a reading room, digital access, and an array of educational materials.</p>
+                    <p>In addition to the wide range of print books and journals, the library offers access to a growing
+                        collection of digital resources, including e-books and academic databases. Students can also
+                        avail themselves of services like book lending, group study rooms, and reference services from
+                        knowledgeable librarians.</p>
+                    <p>The library regularly organizes events like book fairs, author interactions, and workshops on
+                        research methodologies to promote a culture of learning and knowledge sharing among students and
+                        faculty.</p>
+                    <p>We believe that the library is not just a place for borrowing books, but a space where minds come
+                        together, research thrives, and knowledge is shared.</p>
+                </div>
+            </div>
+
+            <!-- Image Slider Section -->
+            <div class="col-md-6">
+                <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel"
+                    data-bs-interval="3000">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="R1.jpg" class="d-block w-100" alt="Library Image 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="R3.jpg" class="d-block w-100" alt="Library Image 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="L4.jpg" class="d-block w-100" alt="Library Image 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="L1.jpg" class="d-block w-100" alt="Library Image 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="L2.jpg" class="d-block w-100" alt="Library Image 5">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="L3.jpg" class="d-block w-100" alt="Library Image 6">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="L5.jpg" class="d-block w-100" alt="Library Image 7">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <br />
+
+        <!-- Resources Section - Table -->
+        <div class="row resources-section text-center">
+            <div class="col-md-12">
+                <h3>Resources Available</h3>
+                <p>The library provides a rich collection of resources for students and faculty, both in print and
+                    electronic formats...</p>
+                <p>To Issue the Book from the library <b><u>Click on this button</u> &nbsp;</b> 
+                    <button class="issue-book"><a href="issue.html"><i>Click</i></a></button>  &nbsp; to redirect to issue book page and <i><u>Collect the book from Library</u>.</i></p>
+                    
+            </div>
+
+            <!-- Print and Electronic Resources in Table -->
+            <div class="col-md-12">
+                
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Print Resources</th>
+                            <th>Electronic Resources</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><a href="#">Books</a></td>
+                            <td><a href="#">eBooks</a></td>
+                        </tr>
+                        <tr>
+                            <td><a href="#">Journals</a></td>
+                            <td><a href="#">Online Journals</a></td>
+                        </tr>
+                        <tr>
+                            <td><a href="#">Magazines</a></td>
+                            <td><a href="#">Research Databases</a></td>
+                        </tr>
+                        <tr>
+                            <td><a href="#">Newspapers</a></td>
+                            <td><a href="#">e-Archives</a></td>
+                        </tr>
+                        <tr>
+                            <td><a href="#">Research Papers</a></td>
+                            <td><a href="#">Audio-Visual Resources</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+            
+        </div>
+
+        <footer>
+            <div class="social-media">
+                <a href="#" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                    <span>Twitter</span>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                    <span>LinkedIn</span>
+                </a>
+            </div>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/ZealInstitutes/" class="btn btn-social-icon btn-facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/p/C6GCpjfNLXO/?utm_source=ig_web_copy_link"
+                    class="btn btn-social-icon btn-instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="#" class="btn btn-social-icon btn-linkedin">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://x.com/ZealEduSoc" class="btn btn-social-icon btn-telegram">
+                    <i class="bi bi-telegram"></i>
+                </a>
+            </div>
+            <div class="contact-info">
+                <ul>
+                    <li><strong>Email:</strong> library@zealedu.edu</li>
+                    <li><strong>Phone:</strong> +91 123 456 7890</li>
+                    <li><strong>Address:</strong> Zeal Education Society, Main Campus, Pune, Maharashtra, India</li>
+                </ul>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Zeal Education Society</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script>
+        // Function to handle issuing the book
+        function issueBook(button) {
+            const resourceName = button.getAttribute('data-resource');
+            const studentId = prompt("Enter your student ID to issue this resource:");
+
+            if (studentId) {
+                // Get the list of already issued books
+                let issuedBooks = JSON.parse(localStorage.getItem('issuedBooks')) || [];
+
+                // Check if the book has already been issued
+                const bookExists = issuedBooks.some(book => book.resourceName === resourceName);
+
+                if (bookExists) {
+                    alert("This book/resource has already been issued to another student.");
+                } else {
+                    // Add the resource to the issued list
+                    issuedBooks.push({
+                        resourceName: resourceName,
+                        studentId: studentId,
+                        issuedAt: new Date().toLocaleString()
+                    });
+
+                    // Save the issued books list to localStorage
+                    localStorage.setItem('issuedBooks', JSON.stringify(issuedBooks));
+
+                    // Disable the button and show that the book is issued
+                    button.disabled = true;
+                    button.innerText = "Issued";
+                    alert(`You have successfully issued ${resourceName}`);
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>
